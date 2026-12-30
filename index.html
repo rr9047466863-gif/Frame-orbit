@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Frame orbit - Personality Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <section id="home">
+      <div class="orbit" aria-hidden="true"><i></i><i></i><i></i></div>
+      <h1>Frame orbit</h1>
+      <p>Answer 20 everyday questions and see which of 16 personality types is closest to you. It takes about 4 minutes.</p>
+      <button id="startBtn" class="primary">Start Test</button>
+      <p class="note">An informal personality estimate. It is not an official MBTI test or a clinical assessment.</p>
+    </section>
+
+    <section id="quiz" hidden>
+      <div class="top">
+        <span id="counter"></span>
+        <button id="homeBtn" class="link">Home</button>
+      </div>
+      <progress id="progress" max="20" value="0" aria-label="Questions answered"></progress>
+      <h2 id="question" tabindex="-1"></h2>
+      <div id="options" role="radiogroup" aria-labelledby="question"></div>
+      <div class="nav">
+        <button id="backBtn">Back</button>
+        <button id="nextBtn" class="primary">Next</button>
+      </div>
+    </section>
+
+    <section id="result" hidden>
+      <p class="note">Your informal personality estimate</p>
+      <h2 id="type" tabindex="-1"></h2>
+      <h3 id="typeName"></h3>
+      <p id="desc"></p>
+      <h3>Your scores</h3>
+      <div id="scores"></div>
+      <h3>Strengths</h3>
+      <p id="strengths"></p>
+      <h3>Possible challenges</h3>
+      <p id="challenges"></p>
+      <h3>Career interests to explore</h3>
+      <p id="careers"></p>
+
+      <details>
+        <summary>How scoring works</summary>
+        <p>Each pair (E–I, S–N, T–F, J–P) has 5 questions. Strongly agree gives 2 points to the side the statement describes, and Agree gives 1. Disagree gives 1 point to the opposite side, and Strongly disagree gives 2. Neutral gives 0.</p>
+        <p>Each pair's total runs from 10 on one side to 10 on the other. The percentage shows where you fall on that line.</p>
+        <p>Ties: if a pair totals 0, the side you leaned to in more questions wins. If that is also equal, we use I, N, F or P. This is only a fixed rule, so read a tied letter as "both".</p>
+      </details>
+
+      <p class="note">This is not an official MBTI test or a clinical assessment. Do not use it alone to choose a career or judge a person.</p>
+      <div class="nav">
+        <button id="reviewBtn">Change my answers</button>
+        <button id="retakeBtn" class="primary">Retake Test</button>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
